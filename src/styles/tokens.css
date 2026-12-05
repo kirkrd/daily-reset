@@ -1,0 +1,48 @@
+/* ── Tokens ──────────────────────────────────────────────────────────────── */
+:root {
+  --bg: #101114;
+  --surface: #18191d;
+  --surface-2: #1f2025;
+  --border: #27272a;
+  --text: #fafafa;
+  --text-2: #a1a1aa;
+  --text-3: #71717a;
+
+  --active: #87b8a2;
+  --rest: #7d9bbd;
+  --breathing: #b3a0cd;
+  --recovery: #d4c19c;
+  --danger: #d98c8c;
+
+  --accent: var(--active);
+
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur: 240ms;
+
+  color-scheme: dark;
+}
+
+[data-type='active'] { --accent: var(--active); }
+[data-type='rest'] { --accent: var(--rest); }
+[data-type='breathing'] { --accent: var(--breathing); }
+[data-type='recovery'] { --accent: var(--recovery); }
+[data-type='prepare'] { --accent: var(--text-2); }
